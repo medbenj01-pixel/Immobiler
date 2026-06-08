@@ -1,0 +1,6 @@
+{
+  "name": "Agence Immobilière",
+  "description": "Site web immobilier moderne, professionnel et responsive pour la recherche, la sélection et la consultation de biens de prestige (villas, appartements, bureaux et terrains).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
